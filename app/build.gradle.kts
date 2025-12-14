@@ -56,7 +56,7 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
-    implementation ("io.insert-koin:koin-androidx-compose:3.4.3")
-    implementation ("io.insert-koin:koin-android:3.4.3")
-    implementation ("io.insert-koin:koin-core:3.4.3")
+    implementation ("io.insert-koin:koin-androidx-compose:4.1.1")
+    implementation ("io.insert-koin:koin-android:4.1.1")
+    implementation ("io.insert-koin:koin-core:4.1.1")
 }

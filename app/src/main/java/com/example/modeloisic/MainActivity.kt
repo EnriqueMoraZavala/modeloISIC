@@ -19,6 +19,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.modeloisic.ui.theme.ModeloISICTheme
 import com.example.modeloisic.views.PetList
+import android.util.Log
 
 
 @OptIn(ExperimentalMaterial3Api::class)

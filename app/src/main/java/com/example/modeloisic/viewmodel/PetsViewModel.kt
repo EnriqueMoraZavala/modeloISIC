@@ -1,9 +1,9 @@
 package com.example.modeloisic.viewmodel
 
 import androidx.lifecycle.ViewModel
-import com.example.modeloisic.data.PetsRepositoryImplements
+import com.example.modeloisic.data.PetsRepository
 
-class PetsViewModel(val repository: PetsRepositoryImplements): ViewModel() {
+class PetsViewModel(val repository: PetsRepository): ViewModel() {
     //private val repository = PetsRepositoryImplements()
     fun getPets()=repository.getPets()
 }

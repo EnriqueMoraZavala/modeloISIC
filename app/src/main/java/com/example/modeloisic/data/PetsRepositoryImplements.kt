@@ -12,7 +12,8 @@ class PetsRepositoryImplements: PetsRepository {
             Pet(7, "Daisy", "Dog"),
             Pet(8, "Rocky", "Dog"),
             Pet(9, "Sadie", "Cat"),
-            Pet(10, "Milo", "Dog")
+            Pet(10, "Milo", "Dog"),
+            Pet(11, "Mac", "Dog")
         )
     }
 }
